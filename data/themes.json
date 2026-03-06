@@ -1,0 +1,141 @@
+{
+  "themes": [
+    {
+      "id": "supermarket",
+      "name": "超市",
+      "titles": ["《走进超市》", "《快乐购物》", "《超市探险》"],
+      "vocabularies": [
+        {"pinyin": "shōu yín yuán", "hanzi": "收银员", "category": "role"},
+        {"pinyin": "gù kè", "hanzi": "顾客", "category": "role"},
+        {"pinyin": "huò jià", "hanzi": "货架", "category": "facility"},
+        {"pinyin": "shōu yín tái", "hanzi": "收银台", "category": "facility"},
+        {"pinyin": "bīng xiāng", "hanzi": "冰箱", "category": "facility"},
+        {"pinyin": "tuī chē", "hanzi": "推车", "category": "item"},
+        {"pinyin": "píng guǒ", "hanzi": "苹果", "category": "item"},
+        {"pinyin": "niú nǎi", "hanzi": "牛奶", "category": "item"},
+        {"pinyin": "miàn bāo", "hanzi": "面包", "category": "item"},
+        {"pinyin": "qì shuǐ", "hanzi": "汽水", "category": "item"},
+        {"pinyin": "guǒ zhī", "hanzi": "果汁", "category": "item"},
+        {"pinyin": "qiān bǐ", "hanzi": "铅笔", "category": "item"},
+        {"pinyin": "cāo zǐ zhǐ", "hanzi": "草稿纸", "category": "item"},
+        {"pinyin": "chū kǒu", "hanzi": "出口", "category": "environment"},
+        {"pinyin": "rù kǒu", "hanzi": "入口", "category": "environment"},
+        {"pinyin": "dēng", "hanzi": "灯", "category": "environment"},
+        {"pinyin": "qiáng", "hanzi": "墙", "category": "environment"}
+      ]
+    },
+    {
+      "id": "hospital",
+      "name": "医院",
+      "titles": ["《快乐医院》", "《小医生》", "《健康小卫士》"],
+      "vocabularies": [
+        {"pinyin": "yī shēng", "hanzi": "医生", "category": "role"},
+        {"pinyin": "hù shi", "hanzi": "护士", "category": "role"},
+        {"pinyin": "bìng rén", "hanzi": "病人", "category": "role"},
+        {"pinyin": "zhěn suǒ", "hanzi": "诊所", "category": "facility"},
+        {"pinyin": "yào fàng", "hanzi": "药房", "category": "facility"},
+        {"pinyin": "tìng zhēn shì", "hanzi": "诊疗室", "category": "facility"},
+        {"pinyin": "guà hào chuāng", "hanzi": "挂号窗", "category": "facility"},
+        {"pinyin": "tīng wěn qì", "hanzi": "听诊器", "category": "item"},
+        {"pinyin": "wěn dù jì", "hanzi": "温度计", "category": "item"},
+        {"pinyin": "yào", "hanzi": "药", "category": "item"},
+        {"pinyin": "mián qiān", "hanzi": "棉签", "category": "item"},
+        {"pinyin": "chuáng", "hanzi": "床", "category": "item"},
+        {"pinyin": "yī yuàn", "hanzi": "医院", "category": "environment"},
+        {"pinyin": "mén", "hanzi": "门", "category": "environment"},
+        {"pinyin": "chuāng", "hanzi": "窗", "category": "environment"}
+      ]
+    },
+    {
+      "id": "park",
+      "name": "公园",
+      "titles": ["《美丽的公园》", "《公园游玩》", "《快乐公园》"],
+      "vocabularies": [
+        {"pinyin": "yuán dīng", "hanzi": "园丁", "category": "role"},
+        {"pinyin": "yòu ér", "hanzi": "幼兒", "category": "role"},
+        {"pinyin": "huā tán", "hanzi": "花坛", "category": "facility"},
+        {"pinyin": "cháng yǐ", "hanzi": "长椅", "category": "facility"},
+        {"pinyin": "qiāo qiāo bǎn", "hanzi": "跷跷板", "category": "facility"},
+        {"pinyin": "huá tǐ", "hanzi": "滑梯", "category": "facility"},
+        {"pinyin": "qiū qiān", "hanzi": "秋千", "category": "facility"},
+        {"pinyin": "huā", "hanzi": "花", "category": "item"},
+        {"pinyin": "shù", "hanzi": "树", "category": "item"},
+        {"pinyin": "cǎo", "hanzi": "草", "category": "item"},
+        {"pinyin": "niǎo", "hanzi": "鸟", "category": "item"},
+        {"pinyin": "hú dié", "hanzi": "蝴蝶", "category": "item"},
+        {"pinyin": "gōng yuán", "hanzi": "公园", "category": "environment"},
+        {"pinyin": "xiǎo lù", "hanzi": "小路", "category": "environment"},
+        {"pinyin": "hé", "hanzi": "河", "category": "environment"},
+        {"pinyin": "tiān", "hanzi": "天", "category": "environment"}
+      ]
+    },
+    {
+      "id": "school",
+      "name": "学校",
+      "titles": ["《我的学校》", "《快乐校园》", "《上学啦》"],
+      "vocabularies": [
+        {"pinyin": "lǎo shī", "hanzi": "老师", "category": "role"},
+        {"pinyin": "xué sheng", "hanzi": "学生", "category": "role"},
+        {"pinyin": "jiào shì", "hanzi": "教室", "category": "facility"},
+        {"pinyin": "tú shū guǎn", "hanzi": "图书馆", "category": "facility"},
+        {"pinyin": "cāo chǎng", "hanzi": "操场", "category": "facility"},
+        {"pinyin": "hēi bǎn", "hanzi": "黑板", "category": "item"},
+        {"pinyin": "zhuō zi", "hanzi": "桌子", "category": "item"},
+        {"pinyin": "yǐ zi", "hanzi": "椅子", "category": "item"},
+        {"pinyin": "shū", "hanzi": "书", "category": "item"},
+        {"pinyin": "bǐ", "hanzi": "笔", "category": "item"},
+        {"pinyin": "běn zi", "hanzi": "本子", "category": "item"},
+        {"pinyin": "shū bāo", "hanzi": "书包", "category": "item"},
+        {"pinyin": "xué xiào", "hanzi": "学校", "category": "environment"},
+        {"pinyin": "xiào mén", "hanzi": "校门", "category": "environment"},
+        {"pinyin": "qí gān", "hanzi": "旗杆", "category": "environment"},
+        {"pinyin": "huā yuán", "hanzi": "花园", "category": "environment"}
+      ]
+    },
+    {
+      "id": "zoo",
+      "name": "动物园",
+      "titles": ["《动物园游记》", "《动物朋友》", "《快乐动物园》"],
+      "vocabularies": [
+        {"pinyin": "sì yǎng yuán", "hanzi": "饲养员", "category": "role"},
+        {"pinyin": "yóu kè", "hanzi": "游客", "category": "role"},
+        {"pinyin": "dòng wù yuán", "hanzi": "动物园", "category": "facility"},
+        {"pinyin": "niǎo lóng", "hanzi": "鸟笼", "category": "facility"},
+        {"pinyin": "shuǐ zú guǎn", "hanzi": "水族馆", "category": "facility"},
+        {"pinyin": "xióng māo", "hanzi": "熊猫", "category": "item"},
+        {"pinyin": "lǎo hǔ", "hanzi": "老虎", "category": "item"},
+        {"pinyin": "shī zi", "hanzi": "狮子", "category": "item"},
+        {"pinyin": "dà xiàng", "hanzi": "大象", "category": "item"},
+        {"pinyin": "cháng jǐng lù", "hanzi": "长颈鹿", "category": "item"},
+        {"pinyin": "hóu zi", "hanzi": "猴子", "category": "item"},
+        {"pinyin": "kǒng què", "hanzi": "孔雀", "category": "item"},
+        {"pinyin": "tù zi", "hanzi": "兔子", "category": "item"},
+        {"pinyin": "sōng shǔ", "hanzi": "松鼠", "category": "item"},
+        {"pinyin": "dòng wù", "hanzi": "动物", "category": "environment"},
+        {"pinyin": "lín zi", "hanzi": "林子", "category": "environment"}
+      ]
+    },
+    {
+      "id": "traffic",
+      "name": "交通",
+      "titles": ["《交通安全》", "《红绿灯》", "《马路上的车》"],
+      "vocabularies": [
+        {"pinyin": "jǐng chá", "hanzi": "警察", "category": "role"},
+        {"pinyin": "sī jī", "hanzi": "司机", "category": "role"},
+        {"pinyin": "lù rén", "hanzi": "路人", "category": "role"},
+        {"pinyin": "mǎ lù", "hanzi": "马路", "category": "facility"},
+        {"pinyin": "rén xíng dào", "hanzi": "人行道", "category": "facility"},
+        {"pinyin": "bān mǎ xiàn", "hanzi": "斑马线", "category": "facility"},
+        {"pinyin": "hóng lǜ dēng", "hanzi": "红绿灯", "category": "item"},
+        {"pinyin": "jiāo tōng zhì", "hanzi": "交通志", "category": "item"},
+        {"pinyin": "qì chē", "hanzi": "汽车", "category": "item"},
+        {"pinyin": "gōng gòng qì chē", "hanzi": "公共汽车", "category": "item"},
+        {"pinyin": "chū zū chē", "hanzi": "出租车", "category": "item"},
+        {"pinyin": "mó tuō chē", "hanzi": "摩托车", "category": "item"},
+        {"pinyin": "zì xíng chē", "hanzi": "自行车", "category": "item"},
+        {"pinyin": "lu pái", "hanzi": "路牌", "category": "environment"},
+        {"pinyin": "jiāo tōng", "hanzi": "交通", "category": "environment"}
+      ]
+    }
+  ]
+}
